@@ -1,0 +1,13 @@
+{
+    "servers": {
+      "todo-mcp": {
+        "type": "stdio",
+        "command": "dotnet",
+        "args": [
+          "run",
+          "--project",
+          "./TodoMcpServer/TodoMcpServer.csproj"
+        ]
+      }
+    }
+  }

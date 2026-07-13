@@ -25,6 +25,7 @@ lerna-debug.log*
 # Editor / IDE
 **/.vscode/*
 !**/.vscode/extensions.json
+!**/.vscode/mcp.json
 .idea/
 *.suo
 *.ntvs*
